@@ -10,7 +10,7 @@
 ![RAM](https://img.shields.io/badge/Requisito-A%20partir%20de%208%20GB%20RAM-f59e0b?style=for-the-badge)
 ![Licença](https://img.shields.io/badge/Licen%C3%A7a-MIT-6366f1?style=for-the-badge)
 
-[⬇️ Baixar Agora](#%EF%B8%8F-baixar-%C3%BAltima-vers%C3%A3o-direto) · [🔥 Novidades v2.0](#-novidades-da-vers%C3%A3o-20) · [📚 O Que Vem no Kit](#-o-que-o-tavivo-entrega) · [🚀 Como Iniciar](#-como-instalar-e-iniciar) · [☕ Doação BTC](#-pague-um-caf%C3%A9-doa%C3%A7%C3%A3o-em-bitcoin)
+[🎬 Ver Vídeo (30s)](#-entenda-a-premissa-em-30-segundos) · [⬇️ Baixar Agora](#%EF%B8%8F-baixar-%C3%BAltima-vers%C3%A3o-direto) · [🔥 Novidades v2.0](#-novidades-da-vers%C3%A3o-20) · [📚 O Que Vem no Kit](#-o-que-o-tavivo-entrega) · [🚀 Como Iniciar](#-como-instalar-e-iniciar) · [☕ Doação BTC](#-pague-um-caf%C3%A9-doa%C3%A7%C3%A3o-em-bitcoin)
 
 </div>
 
@@ -30,6 +30,20 @@ A infraestrutura moderna depende de nuvem, energia e rede — e falha o tempo to
 
 ---
 
+## 🎬 Entenda a Premissa em 30 Segundos
+
+Assista ao vídeo oficial de apresentação do **TaVivo Offline** *(hospedado apenas aqui na página inicial — não ocupa espaço nos pacotes de download)*:
+
+<div align="center">
+
+[![Assistir ao Vídeo Oficial do TaVivo Offline (30s)](https://img.shields.io/badge/%E2%96%B6%EF%B8%8F%20ASSISTIR%20V%C3%8DDEO%20DE%20APRESENTA%C3%87%C3%83O%20(30s)-1d9bf0?style=for-the-badge)](./propaganda/TaVivo_Propaganda_FINAL.mp4)
+
+</div>
+
+> 💡 Clique no botão acima para reproduzir [`TaVivo_Propaganda_FINAL.mp4`](./propaganda/TaVivo_Propaganda_FINAL.mp4) diretamente no GitHub, ou acesse [a página oficial](https://diogoparadox15-prog.github.io/TaVivo/).
+
+---
+
 <div align="center">
 
 *“Ainda que eu atravesse o vale escuro, nada temerei, pois estais comigo.”* — **(Salmo 22/23, 4)**  
@@ -44,7 +58,7 @@ A infraestrutura moderna depende de nuvem, energia e rede — e falha o tempo to
 Se esta ferramenta offline puder ajudar você ou sua família em uma hora difícil, considere apoiar o desenvolvimento:
 
 <div align="center">
-  <img src="./app/static/doe_btc.png" alt="QR Code Bitcoin TaVivo" width="180">
+  <img src="./TaVivo_Emergency_Kit/app/static/doe_btc.png" alt="QR Code Bitcoin TaVivo" width="180">
   <br><br>
   <code>bc1q4fwx7ml5casg3hanr8ep382kwvwzht7hqsl0r7</code>
 </div>
@@ -140,7 +154,7 @@ chmod +x tavivo_mac.sh bin/llama-server
 ---
 
 ## ⚠️ Aviso Legal
-Antes de utilizar em situações reais ou redistribuir este pacote, leia integralmente o **[AVISO_LEGAL.md](./AVISO_LEGAL.md)**.
+Antes de utilizar em situações reais ou redistribuir este pacote, leia integralmente o **[AVISO_LEGAL.md](./TaVivo_Emergency_Kit/AVISO_LEGAL.md)**.
 
 ---
 
