@@ -58,7 +58,7 @@ Assista ao vídeo oficial de apresentação do **TaVivo Offline** *(hospedado ap
 Se esta ferramenta offline puder ajudar você ou sua família em uma hora difícil, considere apoiar o desenvolvimento:
 
 <div align="center">
-  <img src="./TaVivo_Emergency_Kit/app/static/doe_btc.png" alt="QR Code Bitcoin TaVivo" width="180">
+  <img src="./app/static/doe_btc.png" alt="QR Code Bitcoin TaVivo" width="180">
   <br><br>
   <code>bc1q4fwx7ml5casg3hanr8ep382kwvwzht7hqsl0r7</code>
 </div>
@@ -154,7 +154,7 @@ chmod +x tavivo_mac.sh bin/llama-server
 ---
 
 ## ⚠️ Aviso Legal
-Antes de utilizar em situações reais ou redistribuir este pacote, leia integralmente o **[AVISO_LEGAL.md](./TaVivo_Emergency_Kit/AVISO_LEGAL.md)**.
+Antes de utilizar em situações reais ou redistribuir este pacote, leia integralmente o **[AVISO_LEGAL.md](./AVISO_LEGAL.md)**.
 
 ---
 
