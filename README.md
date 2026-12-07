@@ -34,13 +34,8 @@ A infraestrutura moderna depende de nuvem, energia e rede — e falha o tempo to
 
 Assista ao vídeo oficial de apresentação do **TaVivo Offline** *(hospedado apenas aqui na página inicial — não ocupa espaço nos pacotes de download)*:
 
-<div align="center">
-
-[![Assistir ao Vídeo Oficial do TaVivo Offline (30s)](https://img.shields.io/badge/%E2%96%B6%EF%B8%8F%20ASSISTIR%20V%C3%8DDEO%20DE%20APRESENTA%C3%87%C3%83O%20(30s)-1d9bf0?style=for-the-badge)](./propaganda/TaVivo_Propaganda_GitHub_Under10MB.mp4)
-
-</div>
-
-> 💡 Clique no botão acima para assistir [`TaVivo_Propaganda_GitHub_Under10MB.mp4`](./propaganda/TaVivo_Propaganda_GitHub_Under10MB.mp4) (`7,7 MB`) no GitHub, ou acesse [a página oficial](https://diogoparadox15-prog.github.io/TaVivo/).
+https://github.com/user-attachments/assets/f24d407a-cb94-49cd-82f5-fa3f2b8f706a
+> 💡 Use o player acima para assistir [`TaVivo_Propaganda_GitHub_Under10MB.mp4`](./propaganda/TaVivo_Propaganda_GitHub_Under10MB.mp4) (`7,7 MB`) no GitHub, ou acesse [a página oficial](https://diogoparadox15-prog.github.io/TaVivo/).
 
 ---
 
