@@ -30,9 +30,7 @@ A infraestrutura moderna depende de nuvem, energia e rede — e falha o tempo to
 
 ---
 
-## 🎬 Entenda a Premissa em 30 Segundos
-
-Assista ao vídeo oficial de apresentação do **TaVivo Offline** *(hospedado apenas aqui na página inicial — não ocupa espaço nos pacotes de download)*:
+## 🎬 Assista ao vídeo oficial de apresentação do **TaVivo Offline**:
 
 https://github.com/user-attachments/assets/f24d407a-cb94-49cd-82f5-fa3f2b8f706a
 > 💡 Use o player acima para assistir [`TaVivo_Propaganda_GitHub_Under10MB.mp4`](./propaganda/TaVivo_Propaganda_GitHub_Under10MB.mp4) (`7,7 MB`) no GitHub, ou acesse [a página oficial](https://diogoparadox15-prog.github.io/TaVivo/).
