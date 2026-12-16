@@ -274,7 +274,8 @@ namespace TaVivoInstaller
                     CreateNoWindow = true,
                     UseShellExecute = false
                 };
-                Process.Start(psi)?.WaitForExit(5000);
+                var p = Process.Start(psi);
+                if (p != null) p.WaitForExit(5000);
             }
             catch { }
         }

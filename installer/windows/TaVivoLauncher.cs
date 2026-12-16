@@ -54,7 +54,7 @@ namespace TaVivoLauncher
                 ForeColor = Color.White,
                 Font = new Font("Segoe UI", 9.5f, FontStyle.Bold)
             };
-            openBtn.Click += (s, e) => Process.Start(new ProcessStartInfo($"http://127.0.0.1:{WebPort}") { UseShellExecute = true });
+            openBtn.Click += (s, e) => Process.Start(new ProcessStartInfo("http://127.0.0.1:" + WebPort) { UseShellExecute = true });
 
             var stopBtn = new Button
             {
@@ -107,8 +107,8 @@ namespace TaVivoLauncher
 
             if (File.Exists(llamaBin) && File.Exists(modelPath))
             {
-                string mmArg = File.Exists(mmprojPath) ? $"--mmproj \"{mmprojPath}\" " : "";
-                var lsi = new ProcessStartInfo(llamaBin, $"-m \"{modelPath}\" {mmArg}--host 127.0.0.1 --port {LlamaPort} {hwArgs}")
+                string mmArg = File.Exists(mmprojPath) ? string.Format("--mmproj \"{0}\" ", mmprojPath) : "";
+                var lsi = new ProcessStartInfo(llamaBin, string.Format("-m \"{0}\" {1}--host 127.0.0.1 --port {2} {3}", modelPath, mmArg, LlamaPort, hwArgs))
                 {
                     WorkingDirectory = root,
                     UseShellExecute = false,
@@ -139,7 +139,7 @@ namespace TaVivoLauncher
                         using (var wc = new WebClient())
                         {
                             wc.Proxy = null;
-                            wc.DownloadString($"http://127.0.0.1:{WebPort}/api/status");
+                            wc.DownloadString("http://127.0.0.1:" + WebPort + "/api/status");
                             break;
                         }
                     }
@@ -147,8 +147,8 @@ namespace TaVivoLauncher
                 }
                 BeginInvoke(new Action(() =>
                 {
-                    statusLbl.Text = $"Ativo em http://127.0.0.1:{WebPort}\nFeche esta janela quando quiser encerrar.";
-                    Process.Start(new ProcessStartInfo($"http://127.0.0.1:{WebPort}") { UseShellExecute = true });
+                    statusLbl.Text = "Ativo em http://127.0.0.1:" + WebPort + "\nFeche esta janela quando quiser encerrar.";
+                    Process.Start(new ProcessStartInfo("http://127.0.0.1:" + WebPort) { UseShellExecute = true });
                 }));
             }) { IsBackground = true }.Start();
         }
