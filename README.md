@@ -1,10 +1,10 @@
 <div align="center">
 
-# 👍 TaVivo v2.0 — I.A. de Sobrevivência
+# 👍 TaVivo v3.0 — I.A. de Sobrevivência
 
 **Terminal Offline de Emergência · 100% Local · Sem Internet · Sem Nuvem · Sem Mensalidade**
 
-![Versão](https://img.shields.io/badge/Vers%C3%A3o-2.0-1d9bf0?style=for-the-badge)
+![Versão](https://img.shields.io/badge/Vers%C3%A3o-3.0-1d9bf0?style=for-the-badge)
 ![Modo](https://img.shields.io/badge/Modo-100%25%20Offline-00a884?style=for-the-badge)
 ![Sistemas](https://img.shields.io/badge/SO-Windows%20%7C%20Linux%20%7C%20macOS%20%7C%20Android-334155?style=for-the-badge)
 ![RAM](https://img.shields.io/badge/Requisito-A%20partir%20de%208%20GB%20RAM-f59e0b?style=for-the-badge)
@@ -26,14 +26,21 @@ A infraestrutura moderna depende de nuvem, energia e rede — e falha o tempo to
 > [!IMPORTANT]
 > **O mínimo que você precisa ter para sobreviver é um pouco de *brio* e *ferramentas* para diferenciar você de uma ameba.**
 >
-> O **TaVivo** é a sua I.A. de emergência **100% offline**: roda localmente em PCs e notebooks simples (a partir de **8 GB de RAM**), cabe em um pendrive de **4 GB** e agora conta também com **pacote `.apk` separado para Android** e **modo PWA Offline**.
+> O **TaVivo** é a sua I.A. de emergência **100% offline**: roda localmente em PCs e notebooks simples (a partir de **8 GB de RAM**), agora equipado com o motor **Qwen3-VL-4B-Instruct (sem censura)** no computador, além de **pacote `.apk` completo para Android** e **modo PWA Offline**.
 
 ---
 
-## 🎬 Assista ao vídeo oficial de apresentação do **TaVivo Offline**:
+## 🎬 Entenda a Premissa em 30 Segundos
 
-https://github.com/user-attachments/assets/f24d407a-cb94-49cd-82f5-fa3f2b8f706a
-> 💡 Use o player acima para assistir [`TaVivo_Propaganda_GitHub_Under10MB.mp4`](./propaganda/TaVivo_Propaganda_GitHub_Under10MB.mp4) (`7,7 MB`).
+Assista ao vídeo oficial de apresentação do **TaVivo Offline** *(hospedado apenas aqui na página inicial — não ocupa espaço nos pacotes de download)*:
+
+<div align="center">
+
+[![Assistir ao Vídeo Oficial do TaVivo Offline (30s)](https://img.shields.io/badge/%E2%96%B6%EF%B8%8F%20ASSISTIR%20V%C3%8DDEO%20DE%20APRESENTA%C3%87%C3%83O%20(30s)-1d9bf0?style=for-the-badge)](./propaganda/TaVivo_Propaganda_GitHub_Under10MB.mp4)
+
+</div>
+
+> 💡 Clique no botão acima para assistir [`TaVivo_Propaganda_GitHub_Under10MB.mp4`](./propaganda/TaVivo_Propaganda_GitHub_Under10MB.mp4) (`7,7 MB`) no GitHub, ou acesse [a página oficial](https://diogoparadox15-prog.github.io/TaVivo/).
 
 ---
 
@@ -64,33 +71,32 @@ Escolha o pacote do seu sistema — **download gratuito, sem cadastro e sem depe
 
 | Sistema | Pacote de Download Direto | Requisito | Observação |
 | :--- | :--- | :--- | :--- |
-| 🪟 **Windows (10/11 x64)** | [**Baixar TaVivo_Windows.zip**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Windows.zip) | 8 GB RAM | 1 clique (`TaVivo.bat`) — tudo portátil incluso |
-| 🐧 **Linux (Ubuntu e compatíveis — x64)** | [**Baixar TaVivo_Linux.zip**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Linux.zip) | 8 GB RAM | Aceleração GPU Vulkan + CPU automático |
-| 🍎 **macOS (Apple Silicon / Intel)** | [**Baixar TaVivo_macOS.zip**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_macOS.zip) | 8 GB RAM | Aceleração Metal automática |
+| 🪟 **Windows (10/11 x64)** | [**Parte 1**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Windows_Parte1.zip) · [**Parte 2**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Windows_Parte2.zip) | 8 GB RAM | Extraia as 2 partes na mesma pasta e abra `TaVivo.bat` |
+| 🐧 **Linux (Ubuntu e compatíveis — x64)** | [**Parte 1**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Linux_Parte1.zip) · [**Parte 2**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Linux_Parte2.zip) | 8 GB RAM | Extraia as 2 partes na mesma pasta e rode `./tavivo_linux.sh` |
+| 🍎 **macOS (Apple Silicon / Intel)** | [**Parte 1**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_macOS_Parte1.zip) · [**Parte 2**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_macOS_Parte2.zip) | 8 GB RAM | Extraia as 2 partes na mesma pasta e rode `./tavivo_mac.sh` |
 | 🤖 **Android 9+** | [**Baixar TaVivo_Android.apk**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Android.apk) | 8 GB RAM | **Tudo incluso no `.apk`** (Samsung One UI, Xiaomi HyperOS/MIUI, Motorola e compatíveis — sem Play Store) |
 
-> 💡 **Dica:** Baixe hoje, teste com calma e guarde uma cópia em um pendrive de 4 GB. Quando a rede cair, já será tarde para baixar.
+> 💡 **Dica:** Baixe hoje, teste com calma e guarde uma cópia em um pendrive (8 GB+ recomendado) ou HD externo. Quando a rede cair, já será tarde para baixar.
 
 ---
 
-## 🔥 Novidades da Versão 2.0
+## 🔥 Novidades da Versão 3.0
 
 | Novidade | O Que Muda Na Prática |
 | :--- | :--- |
-| 🤖 **App Android Completo (`.apk`)** | Agora você leva o TaVivo no bolso em celulares **Android 9 ou superior** (Samsung One UI, Xiaomi HyperOS/MIUI, Motorola e compatíveis com 8 GB+ RAM), sem Play Store e sem assinatura. |
-| 🎒 **Checklist Interativo "Fim do Mundo"** | Gerencie 6 kits prontos (**EDC, Mochila 72h, Abrigo em Casa 15–90d, Carro, Farmácia de Guerra e Ferramentas/Faraday**) com barra de prontidão (`%`), **alerta de validade** (vencido / vence em 30 dias), itens próprios e backup JSON. |
-| 📲 **Modo PWA 100% Offline** | Instale na tela inicial pelo navegador para abrir manuais e checklists instantaneamente sem internet. |
-| 🧠 **+8 Manuais de Sabedorias & Ofícios** | Nós/amarrações de resgate, sabão com cinzas, costura/impermeabilização, afiação e cordas vegetais, energia solar 12V, escambo/comunidade, defesa residencial passiva (OpSec) e leitura do tempo/calendário agrícola do Brasil. |
-| 🩺 **+8 Manuais de Saúde de Campo** | Triagem de múltiplas vítimas (START), feridas infectadas e quando não suturar, talas improvisadas, doenças tropicais, saúde da mulher/pós-parto e Método Canguru, fitoterapia segura (SUS/RENISUS), doses pediátricas por peso e primeiros socorros veterinários. |
-| 🍲 **+8 Manuais de Comida & Longo Prazo** | PANCs brasileiras seguras (ora-pro-nóbis, taioba, beldroega, mandioca), teste universal de comestibilidade, lactofermentação/defumação, charque/pemmican, armazenamento em PET (1–10 anos), brotos em 5 dias, panela térmica (*haybox*) e pão sem fermento comercial (*levain*). |
-| 🛡️ **+8 Manuais de Itens & Proteção** | Banheiro seco em apartamento, gaiola de Faraday caseira (EMP), farmácia de guerra, rotação FIFO e simulado familiar. |
+| 🧠 **Novo Motor Qwen3-VL-4B (PC)** | Substitui o antigo modelo 2B no Windows/Linux/macOS por um motor **4B multimodal sem censura** muito mais inteligente em português, raciocínio médico e leitura de caixas de remédio por foto. |
+| 🏠 **+7 Manuais de Lockdown & Isolamento** | Quarto de isolamento com pressão negativa caseira, purificador de ar Corsi-Rosenthal, gestão de lixo/pragas em apartamento, treino físico anti-trombose, ensino domiciliar offline, descontaminação na porta e saúde bucal sem dentista. |
+| 📡 **+7 Manuais de Redes Offline & Hardware** | Compartilhar o TaVivo via Wi-Fi local sem internet, Kiwix (Wikipédia offline) + mapas OsmAnd/Organic Maps, walkie-talkie/Meshtastic LoRa, rádio Ondas Curtas/RTL-SDR, criptografia VeraCrypt, manutenção básica de PC/celular e arquivo físico à prova d'água. |
+| 🔧 **+8 Manuais de Ofícios, Produção & Livros** | Encanamento e elétrica residencial (inversor 12V), vedação de telhado/goteiras, vinagre caseiro, codornas/minhocário, primeiros socorros psicológicos em luto (OMS) e sínteses de *Walden*, *Autossuficiência* (John Seymour) e *Manual do Escoteiro*. |
+| 🤖 **App Android Completo (`.apk`)** | Leve o TaVivo no bolso em celulares **Android 9 ou superior** (Samsung One UI, Xiaomi HyperOS/MIUI, Motorola e compatíveis com 8 GB+ RAM), sem Play Store e sem internet. |
+| 🎒 **Checklist Interativo "Fim do Mundo"** | Gerencie 6 kits prontos (**EDC, Mochila 72h, Abrigo em Casa 15–90d, Carro, Farmácia de Guerra e Ferramentas/Faraday**) com barra de prontidão (`%`), **alerta de validade**, itens próprios e backup JSON. |
 
 ---
 
 ## 📚 O Que o TaVivo Entrega
 
 - **I.A. Multimodal 100% Local:** converse por texto ou envie **fotos pela câmera** (caixas de remédio, ferimentos e consultas rápidas) sem nenhum dado sair do seu aparelho.
-- **Biblioteca Real com 248 Documentos (21 Fontes):** medicina de campo, farmacologia Brasil (comerciais e genéricos), psicologia de crise, engenharia/mecânica, rádio off-grid, legislação e **Bíblia Sagrada Católica completa (73 livros)**.
+- **Biblioteca Real com 270 Documentos (24 Fontes):** medicina de campo, farmacologia Brasil (comerciais e genéricos), psicologia de crise, lockdown/isolamento, redes offline, engenharia/mecânica, rádio off-grid, legislação e **Bíblia Sagrada Católica completa (73 livros)**.
 - **Geografia Offline do Brasil:** base embarcada com os **5.571 municípios do IBGE** e referências hidrográficas sem depender de GPS conectado.
 - **Segurança & Triagem:** Trava Visual antialucinação (bloqueia chutes perigosos em plantas/animais), Cartão Vermelho de emergência e gerador de **Resumo Clínico para SAMU 192 / Bombeiros 193**.
 - **Interface Familiar (3 Temas):** alterne com 1 clique entre os temas **X**, **WhatsApp** e **Branco**.

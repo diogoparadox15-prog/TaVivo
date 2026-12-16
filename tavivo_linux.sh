@@ -6,8 +6,8 @@ cd "$(dirname "$0")"
 LLAMA_PORT="${TAVIVO_LLAMA_PORT:-9931}"
 WEB_PORT="${TAVIVO_WEB_PORT:-9876}"
 LLAMA_BIN="./bin/llama-server"
-MODEL_PATH="./models/LFM3-Omni-2B-Uncensored-abliterated-Q4_K_M.gguf"
-MMPROJ_PATH="./models/mmproj-LFM3-Omni-2B-Q4_K_M.gguf"
+MODEL_PATH="./models/Qwen3-VL-4B-Instruct-abliterated.Q4_K_M.gguf"
+MMPROJ_PATH="./models/Qwen3-VL-4B-Instruct-abliterated.mmproj-Q8_0.gguf"
 LLAMA_PID=""
 export NO_PROXY="127.0.0.1,localhost"
 export no_proxy="127.0.0.1,localhost"
@@ -34,6 +34,11 @@ if ! command -v python3 >/dev/null 2>&1; then
 fi
 
 chmod +x "${LLAMA_BIN}" 2>/dev/null || true
+
+if [[ ! -f "${MODEL_PATH}" && -f "${MODEL_PATH}.part1" && -f "${MODEL_PATH}.part2" ]]; then
+    echo "[0/2] Montando modelo Qwen3-VL-4B na primeira execução..."
+    cat "${MODEL_PATH}.part1" "${MODEL_PATH}.part2" > "${MODEL_PATH}" && rm -f "${MODEL_PATH}.part1" "${MODEL_PATH}.part2"
+fi
 
 if [[ -x "${LLAMA_BIN}" && -f "${MODEL_PATH}" ]]; then
     echo "[1/2] Iniciando Motor IA (llama-server) na porta ${LLAMA_PORT}..."

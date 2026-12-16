@@ -14,10 +14,20 @@ echo.
 set "LLAMA_PORT=9931"
 set "WEB_PORT=9876"
 set "LLAMA_BIN=bin\llama-server.exe"
-set "MODEL_PATH=models\LFM3-Omni-2B-Uncensored-abliterated-Q4_K_M.gguf"
-set "MMPROJ_PATH=models\mmproj-LFM3-Omni-2B-Q4_K_M.gguf"
+set "MODEL_PATH=models\Qwen3-VL-4B-Instruct-abliterated.Q4_K_M.gguf"
+set "MMPROJ_PATH=models\Qwen3-VL-4B-Instruct-abliterated.mmproj-Q8_0.gguf"
 set "NO_PROXY=127.0.0.1,localhost"
 set "no_proxy=127.0.0.1,localhost"
+
+if not exist "%MODEL_PATH%" (
+    if exist "%MODEL_PATH%.part1" if exist "%MODEL_PATH%.part2" (
+        echo [0/2] Montando modelo Qwen3-VL-4B na primeira execucao...
+        copy /b "%MODEL_PATH%.part1" + "%MODEL_PATH%.part2" "%MODEL_PATH%" >nul
+        if exist "%MODEL_PATH%" (
+            del /f /q "%MODEL_PATH%.part1" "%MODEL_PATH%.part2" >nul 2>&1
+        )
+    )
+)
 
 :: Detectar Python portatil embutido ou Python do sistema
 set "PYTHON_BIN="

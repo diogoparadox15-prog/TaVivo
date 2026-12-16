@@ -35,6 +35,7 @@ CORE_FILES = [
     "servidor_tavivo.py",
     "preparar_pacote.py",
     "atualizar_biblioteca.py",
+    "novos_manuais_lockdown.py",
 ]
 
 CORE_DIRS = [
@@ -129,8 +130,8 @@ def download_dependencies():
 def check_workspace():
     """Verifica presença dos pesos GGUF, SQLite FTS5 e scripts."""
     checks = {
-        "Modelo LFM3-Omni-2B-Uncensored-abliterated-Q4_K_M.gguf": os.path.join(ROOT, "models", "LFM3-Omni-2B-Uncensored-abliterated-Q4_K_M.gguf"),
-        "Projetor mmproj-LFM3-Omni-2B-Q4_K_M.gguf": os.path.join(ROOT, "models", "mmproj-LFM3-Omni-2B-Q4_K_M.gguf"),
+        "Modelo Qwen3-VL-4B-Instruct-abliterated.Q4_K_M.gguf": os.path.join(ROOT, "models", "Qwen3-VL-4B-Instruct-abliterated.Q4_K_M.gguf"),
+        "Projetor Qwen3-VL-4B-Instruct-abliterated.mmproj-Q8_0.gguf": os.path.join(ROOT, "models", "Qwen3-VL-4B-Instruct-abliterated.mmproj-Q8_0.gguf"),
         "Banco SQLite FTS5 (index.sqlite)": os.path.join(ROOT, "library.noindex", "index.sqlite"),
     }
     ok = True

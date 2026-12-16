@@ -12,8 +12,8 @@ android {
         applicationId = "com.tavivo.app"
         minSdk = 28
         targetSdk = 34
-        versionCode = 7
-        versionName = "2.0.5"
+        versionCode = 8
+        versionName = "3.0.0"
 
         ndk {
             abiFilters += "arm64-v8a"

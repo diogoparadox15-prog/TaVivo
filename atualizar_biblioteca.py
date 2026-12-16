@@ -14,6 +14,8 @@ import json
 import os
 import sqlite3
 
+from novos_manuais_lockdown import LOCKDOWN_MANUALS, LOCKDOWN_SOURCES
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 LIB_DIR = os.path.join(ROOT, "library.noindex")
 DB_PATH = os.path.join(LIB_DIR, "index.sqlite")
@@ -773,7 +775,7 @@ AVISO: Só utilize este protocolo em risco real de inanição absoluta (dias sem
 
 def ensure_sources(db):
     source_ids = {}
-    for key, label, topic, origin, lic in NEW_SOURCES:
+    for key, label, topic, origin, lic in NEW_SOURCES + LOCKDOWN_SOURCES:
         row = db.execute("SELECT id FROM sources WHERE key=?", (key,)).fetchone()
         if row:
             sid = row[0]
@@ -904,7 +906,7 @@ def main():
     db = sqlite3.connect(DB_PATH)
     try:
         source_ids = ensure_sources(db)
-        for fname, skey, title, content in MANUALS:
+        for fname, skey, title, content in MANUALS + LOCKDOWN_MANUALS:
             rel_path = f"ptbr/{fname}"
             upsert_manual(db, source_ids[skey], rel_path, title, content)
 

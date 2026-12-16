@@ -175,6 +175,18 @@ PTBR_SYNONYMS = {
     "bug-in": ["abrigo", "residencial", "banheiro", "seco"],
     "faraday": ["emp", "tempestade", "documentos"],
     "emp": ["faraday", "gaiola", "tempestade"],
+    "lockdown": ["quarentena", "isolamento", "confinamento", "apartamento"],
+    "quarentena": ["isolamento", "quarto", "lockdown", "contagiosas"],
+    "trombose": ["confinamento", "rotina", "vitamina"],
+    "dente": ["bucal", "dentista", "cárie", "abscesso"],
+    "abscesso": ["bucal", "dentista", "angina"],
+    "kiwix": ["wikipédia", "offline", "mapas", "osmand"],
+    "mapas": ["osmand", "organic", "kiwix", "offline"],
+    "walkie": ["walkie-talkie", "pmr", "meshtastic", "rádio"],
+    "inversor": ["12v", "disjuntor", "senoidal", "elétrica"],
+    "goteira": ["telhado", "vedação", "alvenaria"],
+    "codorna": ["codornas", "minhocário", "aquaponia"],
+    "luto": ["psicológicos", "choque", "reconstrução"],
 }
 
 
@@ -649,7 +661,7 @@ def stream_chat(
         messages.append({"role": "user", "content": final_user_text})
 
     payload = {
-        "model": "LFM3-Omni-2B",
+        "model": "Qwen3-VL-4B-Instruct-abliterated",
         "messages": messages,
         "stream": True,
         "temperature": temperature,
