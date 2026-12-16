@@ -15,8 +15,8 @@ jobs:
         shell: cmd
         run: |
           set CSC=C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe
-          %CSC% /nologo /target:winexe /optimize+ /r:System.IO.Compression.dll /r:System.IO.Compression.FileSystem.dll /out:TaVivo_Instalador_Windows.exe installer\windows\TaVivoInstaller.cs
-          %CSC% /nologo /target:winexe /optimize+ /out:TaVivo.exe installer\windows\TaVivoLauncher.cs
+          %CSC% /nologo /target:winexe /optimize+ /r:System.dll /r:System.Drawing.dll /r:System.Windows.Forms.dll /r:System.IO.Compression.dll /r:System.IO.Compression.FileSystem.dll /out:TaVivo_Instalador_Windows.exe installer\windows\TaVivoInstaller.cs
+          %CSC% /nologo /target:winexe /optimize+ /r:System.dll /r:System.Drawing.dll /r:System.Windows.Forms.dll /out:TaVivo.exe installer\windows\TaVivoLauncher.cs
           dir TaVivo_Instalador_Windows.exe TaVivo.exe
       - uses: actions/upload-artifact@v4
         with:
@@ -44,6 +44,40 @@ jobs:
           path: |
             TaVivo_Instalador_Linux
             TaVivo_Instalador_macOS
+
+  test-linux-vm:
+    needs: [build-unix-installers]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          name: unix-installers
+      - name: Test TaVivo Linux Core, Library (270 docs), Bench & Web Server on Clean Ubuntu VM
+        run: |
+          chmod +x TaVivo_Instalador_Linux tavivo_linux.sh
+          file TaVivo_Instalador_Linux
+          python3 atualizar_biblioteca.py
+          python3 tavivo_bench.py --args
+          python3 -c "
+          import json, sqlite3, threading, urllib.request, servidor_tavivo
+          db = sqlite3.connect('library.noindex/index.sqlite')
+          assert db.execute('PRAGMA integrity_check').fetchall() == [('ok',)]
+          srv = servidor_tavivo.ThreadingHTTPServer(('127.0.0.1', 19876), servidor_tavivo.TaVivoHandler)
+          threading.Thread(target=srv.serve_forever, daemon=True).start()
+          try:
+              for p in ['/', '/api/status', '/api/sources', '/api/search?q=lockdown', '/api/search?q=corsi']:
+                  with urllib.request.urlopen('http://127.0.0.1:19876' + p, timeout=5) as r:
+                      assert r.status == 200
+                      body = r.read().decode('utf-8')
+                      if p == '/api/status':
+                          st = json.loads(body)
+                          assert st['articles'] == 270 and st['sources'] == 24, st
+              print('[VM UBUNTU OK] 270 docs, 24 sources, HTTP + RAG verified on clean cloud VM!')
+          finally:
+              srv.shutdown()
+              srv.server_close()
+          "
 
   build-apk:
     runs-on: ubuntu-latest
@@ -98,7 +132,7 @@ jobs:
           path: TaVivo_Android.apk
 
   publish-release:
-    needs: [build-windows, build-unix-installers, build-apk]
+    needs: [build-windows, build-unix-installers, test-linux-vm, build-apk]
     if: startsWith(github.ref, 'refs/tags/')
     runs-on: ubuntu-latest
     permissions:
