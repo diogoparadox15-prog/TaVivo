@@ -69,11 +69,11 @@ Se esta ferramenta offline puder ajudar você ou sua família em uma hora difíc
 
 Escolha o pacote do seu sistema — **download gratuito, sem cadastro e sem depender de lojas**:
 
-| Sistema | Pacote de Download Direto | Requisito | Observação |
+| Sistema | Download Direto (Instalador Único) | Requisito | Observação |
 | :--- | :--- | :--- | :--- |
-| 🪟 **Windows (10/11 x64)** | [**Parte 1**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Windows_Parte1.zip) · [**Parte 2**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Windows_Parte2.zip) | 8 GB RAM | Extraia as 2 partes na mesma pasta e abra `TaVivo.bat` |
-| 🐧 **Linux (Ubuntu e compatíveis — x64)** | [**Parte 1**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Linux_Parte1.zip) · [**Parte 2**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Linux_Parte2.zip) | 8 GB RAM | Extraia as 2 partes na mesma pasta e rode `./tavivo_linux.sh` |
-| 🍎 **macOS (Apple Silicon / Intel)** | [**Parte 1**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_macOS_Parte1.zip) · [**Parte 2**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_macOS_Parte2.zip) | 8 GB RAM | Extraia as 2 partes na mesma pasta e rode `./tavivo_mac.sh` |
+| 🪟 **Windows (10/11 x64)** | [**Baixar TaVivo_Instalador_Windows.exe**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Instalador_Windows.exe) | 8 GB RAM | Instalador gráfico + cria atalho **`TaVivo.exe`** (sem `.bat`) |
+| 🐧 **Linux (Ubuntu e compatíveis — x64)** | [**Baixar TaVivo_Instalador_Linux**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Instalador_Linux) | 8 GB RAM | Instala tudo em `~/TaVivo` + atalho no menu |
+| 🍎 **macOS (Apple Silicon / Intel)** | [**Baixar TaVivo_Instalador_macOS**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Instalador_macOS) | 8 GB RAM | Instala tudo em `~/TaVivo` + atalho no Desktop |
 | 🤖 **Android 9+** | [**Baixar TaVivo_Android.apk**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Android.apk) | 8 GB RAM | **Tudo incluso no `.apk`** (Samsung One UI, Xiaomi HyperOS/MIUI, Motorola e compatíveis — sem Play Store) |
 
 > 💡 **Dica:** Baixe hoje, teste com calma e guarde uma cópia em um pendrive (8 GB+ recomendado) ou HD externo. Quando a rede cair, já será tarde para baixar.
@@ -119,24 +119,23 @@ Escolha o pacote do seu sistema — **download gratuito, sem cadastro e sem depe
 ## 🚀 Como Instalar e Iniciar
 
 ### 🪟 Windows (10 / 11 — x64)
-1. Extraia **todo** o conteúdo de `TaVivo_Windows.zip` antes de executar.
-2. Dê um duplo clique em **`TaVivo.bat`** (se o SmartScreen aparecer, clique em *Mais informações* → *Executar mesmo assim*).
-3. O navegador abrirá automaticamente em `http://127.0.0.1:9876`.
+1. Baixe e execute **`TaVivo_Instalador_Windows.exe`** (se o SmartScreen aparecer, clique em *Mais informações* → *Executar mesmo assim*).
+2. Clique em **Instalar TaVivo**: ele baixa e configura tudo sozinho e cria o atalho **TaVivo Offline** (`TaVivo.exe`) na Área de Trabalho e Menu Iniciar — depois disso funciona 100% offline sem precisar de `.bat`!
 
 ### 🐧 Linux (Ubuntu e compatíveis — x64)
 ```bash
-cd TaVivo_Emergency_Kit
-chmod +x tavivo_linux.sh bin/llama-server
-./tavivo_linux.sh
+chmod +x TaVivo_Instalador_Linux
+./TaVivo_Instalador_Linux
 ```
+O instalador baixa os componentes uma única vez para `~/TaVivo`, cria o atalho no menu de aplicativos e abre o TaVivo automaticamente.
 
 ### 🍎 macOS (Apple Silicon / Intel)
 ```bash
-cd TaVivo_Emergency_Kit
-xattr -cr .
-chmod +x tavivo_mac.sh bin/llama-server
-./tavivo_mac.sh
+xattr -cr TaVivo_Instalador_macOS
+chmod +x TaVivo_Instalador_macOS
+./TaVivo_Instalador_macOS
 ```
+O instalador baixa os componentes uma única vez para `~/TaVivo`, desbloqueia o Gatekeeper e cria o atalho **TaVivo Offline.command** na Mesa (Desktop).
 
 ### 🤖 Android 9 ou superior (Samsung One UI, Xiaomi HyperOS/MIUI, Motorola e compatíveis)
 1. Baixe **`TaVivo_Android.apk`** direto da página de Releases (não precisa de Play Store).
