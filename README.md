@@ -71,7 +71,7 @@ Escolha o pacote do seu sistema — **download gratuito, sem cadastro e sem depe
 
 | Sistema | Download Direto (Instalador Único) | Requisito | Observação |
 | :--- | :--- | :--- | :--- |
-| 🪟 **Windows (10/11 x64)** | [**Baixar TaVivo_Instalador_Windows.exe**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Instalador_Windows.exe) | 8 GB RAM | Instalador gráfico + cria atalho **`TaVivo.exe`** (sem `.bat`) |
+| 🪟 **Windows (10/11 x64)** | [**Baixar TaVivo_Instalador_Windows.exe**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Instalador_Windows.exe) | 8 GB RAM | Instalador gráfico + cria atalho **`TaVivo.exe`** |
 | 🐧 **Linux (Ubuntu e compatíveis — x64)** | [**Baixar TaVivo_Instalador_Linux**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Instalador_Linux) | 8 GB RAM | Instala tudo em `~/TaVivo` + atalho no menu |
 | 🍎 **macOS (Apple Silicon / Intel)** | [**Baixar TaVivo_Instalador_macOS**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Instalador_macOS) | 8 GB RAM | Instala tudo em `~/TaVivo` + atalho no Desktop |
 | 🤖 **Android 9+** | [**Baixar TaVivo_Android.apk**](https://github.com/diogoparadox15-prog/TaVivo/releases/latest/download/TaVivo_Android.apk) | 8 GB RAM | **Tudo incluso no `.apk`** (Samsung One UI, Xiaomi HyperOS/MIUI, Motorola e compatíveis — sem Play Store) |
@@ -120,7 +120,7 @@ Escolha o pacote do seu sistema — **download gratuito, sem cadastro e sem depe
 
 ### 🪟 Windows (10 / 11 — x64)
 1. Baixe e execute **`TaVivo_Instalador_Windows.exe`** (se o SmartScreen aparecer, clique em *Mais informações* → *Executar mesmo assim*).
-2. Clique em **Instalar TaVivo**: ele baixa e configura tudo sozinho e cria o atalho **TaVivo Offline** (`TaVivo.exe`) na Área de Trabalho e Menu Iniciar — depois disso funciona 100% offline sem precisar de `.bat`!
+2. Clique em **Instalar TaVivo**: ele baixa e configura tudo sozinho e cria o atalho **TaVivo Offline** (`TaVivo.exe`) na Área de Trabalho e Menu Iniciar — depois disso funciona 100% offline!
 
 ### 🐧 Linux (Ubuntu e compatíveis — x64)
 ```bash

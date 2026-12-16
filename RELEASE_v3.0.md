@@ -32,7 +32,7 @@
 
 | Plataforma | Instalador Único | O Que Ele Faz |
 | :--- | :--- | :--- |
-| 🪟 **Windows (10 / 11 x64)** | `TaVivo_Instalador_Windows.exe` | Instalador gráfico que baixa os blocos, monta tudo sozinho e cria o atalho **`TaVivo.exe`** (sem `.bat`!) |
+| 🪟 **Windows (10 / 11 x64)** | `TaVivo_Instalador_Windows.exe` | Instalador gráfico que baixa os blocos, monta tudo sozinho e cria o atalho **`TaVivo.exe`** |
 | 🐧 **Linux (Ubuntu e compatíveis — x64)** | `TaVivo_Instalador_Linux` | Baixa e instala em `~/TaVivo` + cria atalho no menu do sistema |
 | 🍎 **macOS (Apple Silicon)** | `TaVivo_Instalador_macOS` | Baixa e instala em `~/TaVivo` + cria atalho no Desktop |
 | 🤖 **Android 9 ou superior** | `TaVivo_Android.apk` | App completo tudo-em-um (8 GB RAM+) |
